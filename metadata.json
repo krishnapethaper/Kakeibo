@@ -1,0 +1,6 @@
+{
+  "name": "Kakebo Ledger",
+  "description": "Mindful Japanese expense tracker and printable Kakebo journal with monthly planning, four-pillar logging, and reflections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
