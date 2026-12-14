@@ -73,8 +73,8 @@ export function AboutAuthorModal({ isOpen, onClose }: AboutAuthorModalProps) {
 
         <div className="p-6 space-y-5 text-sm text-[#1C1917] leading-relaxed">
           <p className="font-serif italic text-xl text-[#1C1917] leading-snug pb-4 border-b border-[#DED6C6]">
-            &ldquo;After trying out multiple ways—both digital and manual—I
-            decided to vibe code this tool myself to help myself and people like
+            &ldquo;After trying out multiple ways, both digital and manual, I
+            decided to vibe code this tool to help myself and people like
             me find where the money goes, how to control it, and how to stick to
             a plan.&rdquo;
           </p>
@@ -83,7 +83,7 @@ export function AboutAuthorModal({ isOpen, onClose }: AboutAuthorModalProps) {
             Built around the calm, deliberate Kakebo rhythm, this ledger gives
             you a choice: track expenses digitally with automatic math, print
             blank sheets to fill out by hand, or archive finished months on
-            paper—all while keeping your numbers private in your own browser.
+            paper, all while keeping your numbers private in your own browser.
           </p>
 
           {/* LinkedIn Connect */}
